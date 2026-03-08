@@ -1,0 +1,173 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "nagari-1",
+                "nama": "Nagari Sungai Tarab",
+                "kabupaten": "Tanah Datar",
+                "tingkat_risiko": "tinggi",
+                "populasi": 8500,
+                "operator_wews": 12,
+                "dana_terkumpul": 45000000,
+                "target_dana": 120000000,
+                "jumlah_donatur": 187,
+                "laporan_aktif": 8,
+                "kebutuhan": {
+                    "shelter": 35,
+                    "pangan": 60,
+                    "medis": 20,
+                    "infrastruktur": 45
+                }
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            100.55,
+                            -0.45
+                        ],
+                        [
+                            100.60,
+                            -0.45
+                        ],
+                        [
+                            100.62,
+                            -0.42
+                        ],
+                        [
+                            100.60,
+                            -0.39
+                        ],
+                        [
+                            100.55,
+                            -0.39
+                        ],
+                        [
+                            100.53,
+                            -0.42
+                        ],
+                        [
+                            100.55,
+                            -0.45
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "nagari-2",
+                "nama": "Nagari Lasi",
+                "kabupaten": "Agam",
+                "tingkat_risiko": "sedang",
+                "populasi": 5200,
+                "operator_wews": 8,
+                "dana_terkumpul": 28000000,
+                "target_dana": 75000000,
+                "jumlah_donatur": 94,
+                "laporan_aktif": 3,
+                "kebutuhan": {
+                    "shelter": 15,
+                    "pangan": 30,
+                    "medis": 10,
+                    "infrastruktur": 25
+                }
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            100.30,
+                            -0.28
+                        ],
+                        [
+                            100.35,
+                            -0.28
+                        ],
+                        [
+                            100.37,
+                            -0.25
+                        ],
+                        [
+                            100.35,
+                            -0.22
+                        ],
+                        [
+                            100.30,
+                            -0.22
+                        ],
+                        [
+                            100.28,
+                            -0.25
+                        ],
+                        [
+                            100.30,
+                            -0.28
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "nagari-3",
+                "nama": "Nagari Salimpaung",
+                "kabupaten": "Tanah Datar",
+                "tingkat_risiko": "rendah",
+                "populasi": 6800,
+                "operator_wews": 15,
+                "dana_terkumpul": 62000000,
+                "target_dana": 90000000,
+                "jumlah_donatur": 231,
+                "laporan_aktif": 1,
+                "kebutuhan": {
+                    "shelter": 5,
+                    "pangan": 10,
+                    "medis": 5,
+                    "infrastruktur": 15
+                }
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            100.70,
+                            -0.52
+                        ],
+                        [
+                            100.75,
+                            -0.52
+                        ],
+                        [
+                            100.77,
+                            -0.49
+                        ],
+                        [
+                            100.75,
+                            -0.46
+                        ],
+                        [
+                            100.70,
+                            -0.46
+                        ],
+                        [
+                            100.68,
+                            -0.49
+                        ],
+                        [
+                            100.70,
+                            -0.52
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

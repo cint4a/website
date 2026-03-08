@@ -1,0 +1,22 @@
+{
+  "name": "sigab-web",
+  "version": "1.0.0",
+  "description": "SIGAB — Sistem Antisipasi Banjir Bandang Berbasis Komunitas",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "npx serve",
+    "deploy": "npx vercel --prod"
+  },
+  "keywords": [
+    "sigab",
+    "flood",
+    "anticipation",
+    "indonesia"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
